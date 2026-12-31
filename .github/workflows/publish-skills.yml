@@ -6,6 +6,7 @@ on:
     paths:
       - 'skills/**'
       - 'scripts/build-discovery-index.mjs'
+  workflow_dispatch:
 
 permissions:
   contents: write
